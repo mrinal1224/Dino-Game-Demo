@@ -1,0 +1,99 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  transition: background-color 0.5s;
+  margin-top: 30px;
+}
+
+.day {
+  background-color: #e0f7fa;
+}
+
+.night {
+  background-color: #263238;
+  color: white;
+}
+
+.game {
+  width: 600px;
+  height: 200px;
+  border: 2px solid black;
+  margin: 20px auto;
+  position: relative;
+  overflow: hidden;
+  background-color: white;
+}
+
+#dino {
+  width: 50px;
+  height: 50px;
+  background-image: url("img/trex.png");
+  background-size: 50px 50px;
+  position: absolute;
+  bottom: 0;
+  left: 50px;
+}
+
+.jump {
+  animation: jump 0.3s linear;
+}
+
+@keyframes jump {
+  0% { bottom: 0; }
+  30% { bottom: 30px; }
+  50% { bottom: 70px; }
+  80% { bottom: 30px; }
+  100% { bottom: 0; }
+}
+
+.duck {
+  height: 30px;
+  background-size: 50px 30px;
+}
+
+#cactus {
+  width: 20px;
+  height: 40px;
+  background-image: url("img/cactus.png");
+  background-size: cover;
+  position: absolute;
+  bottom: 0;
+  left: 580px;
+  animation: block 1s infinite linear;
+}
+
+@keyframes block {
+  0% { left: 580px; }
+  100% { left: -20px; }
+}
+
+#cloud {
+  width: 100px;
+  height: 40px;
+  background: lightgray;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+  left: 600px;
+  animation: cloudMove 10s infinite linear;
+}
+
+@keyframes cloudMove {
+  from { left: 600px; }
+  to { left: -120px; }
+}
+
+#restart {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#restart:hover {
+  background-color: #45a049;
+}
